@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <title>FloraDesk</title>
+
+</head>
+
+<body>
+
+    <div class="flex  ">
+
+        <nav class=" p-5 bg-[#005F02] w-1/5  flex flex-col gap-20">
+
+            <p class="text-white text-4xl"><i class="fa-solid fa-seedling"></i>FloraDesk</p>
+
+            <ul class="flex flex-col gap-10 ">
+                <li><a href="#statistique">
+                        <p class="text-white text-xl"><i class="fa-regular fa-house"></i> Tableau de bord</p>
+                    </a></li>
+                <li><a href="#meteo">
+                        <p class="text-white text-xl"><i class="fa-solid fa-cloud-sun"></i> Météo</p>
+                    </a></li>
+                <li><a href="#cartes">
+                        <p class="text-white text-xl"><i class="fa-brands fa-pagelines"></i> Cartes</p>
+                    </a></li>
+                <li><a href="">
+                        <p class="text-white text-xl"><i class="fa-solid fa-gears"></i> Paramètres</p>
+                    </a></li>
+            </ul>
+        </nav>
+
+
+        <main class="flex flex-col gap-10 p-10 bg-[#E8F5E9]">
+            <p>bonjour! Flora</p>
+
+
+
+
+            <div id="statistique" class=" grid sm:grid-cols-1 grid-cols-3 gap-10">
+
+                <div class="grid sm:grid-cols-1 lg:grid-cols-3 gap-10">
+
+
+                    <div class="border rounded-xl  bg-[#F1F3E0] w-100 h-30">
+                        <div class="flex display: flex p-2">
+                            <p class="text-4xl   m-1 w-20"><i class="fa-solid fa-leaf"></i> </p>
+                            <p class="text-4xl italic">2000</p>
+                        </div>
+                        <div class="flex justify-center items-center">
+                            <p class="text-xl">nombre totale</p>
+                        </div>
+                    </div>
+
+
+                    <div class="border rounded-xl  bg-[#F1F3E0] w-100 h-30">
+                        <div class="flex display: flex p-2">
+                            <p class="text-4xl   m-1 w-20"><i class="fa-solid fa-sack-dollar"></i> </p>
+                            <p class="text-4xl italic">190000 DH</p>
+                        </div>
+                        <div class="flex justify-center items-center">
+                            <p class="text-xl">prix totale</p>
+                        </div>
+                    </div>
+                    <div class="border rounded-xl  bg-[#F1F3E0] w-100 h-30">
+                        <div class="flex display: flex p-2">
+                            <p class="text-4xl   m-1 w-20"><i class="fa-solid fa-warehouse"></i> </p>
+                            <p class="text-4xl italic">35600</p>
+                        </div>
+                        <div class="flex justify-center items-center">
+                            <p class="text-xl">stock totale</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div id="meteo" class="grid grid-cols-1 border rounded-xl p-3 gap-5 bg-[#66BB6A]">
+
+                    <p class="p-3 italic ">Choisissez la ville qui vous convient, s'il vous plaît</p>
+
+                    <select class="border rounded-xl  h-11 p-2 bg-white">
+                        <option value="" selected disabled> Choix la ville</option>
+                        <option value="Rabat">Rabat</option>
+                        <option value="Youssoufia">Youssoufia</option>
+                        <option value="Nador">Nador</option>
+                        <option value="Safi">Safi</option>
+                        <option value="Casablanca">Casablanca</option>
+                        <option value="Agadir">Agadir</option>
+                        <option value="Marrakech">Marrakech</option>
+                        <option value="Meknes">Meknès</option>
+                    </select>
+                    <div class="flex gap-10">
+                        <div class="border rounded-xl h-11 p-2 w-[20%] bg-white">
+                            <p><i class="fa-solid fa-location-dot"></i> Youssoufia</p>
+                        </div>
+
+                        <div class="border rounded-xl h-11 p-2 w-[60%] bg-white">
+                            <p> wax salah li zira3a wele la true bg: green false bg: red</p>
+                        </div>
+                    </div>
+
+
+
+                    <div class="flex display: flex gap-10 ">
+                        <div
+                            class=" bg-white flex flex-col justify-center items-center border rounded-xl w-[30%] h-35 gap-3">
+                            <h1 class="  text-6xl"><i class="fa-solid fa-cloud-showers-heavy"></i></h1>
+                            <p class=" text-xl">25 mm</p>
+                        </div>
+                        <div
+                            class=" bg-white flex flex-col justify-center items-center border rounded-xl w-[30%] h-35 gap-3">
+                            <h1 class="  text-6xl"><i class="fa-solid fa-wind"></i></h1>
+                            <p class=" text-xl">25 km/h </p>
+                        </div>
+                        <div
+                            class=" bg-white flex flex-col justify-center items-center border rounded-xl w-[30%] h-35 gap-3">
+                            <h1 class="  text-6xl"><i class="fa-solid fa-temperature-high"> </i></h1>
+                            <p class=" text-xl">25 ºc</p>
+                        </div>
+
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="flex display: flex gap-[5%]">
+                <input type="text" placeholder="Search for anything..."
+                    class="border rounded-xl w-[50%] h-11 p-4 bg-white">
+
+                <select class="border rounded-xl w-[30%] h-11 p-2 bg-white">
+                    <option value="" selected disabled> Choix type filter</option>
+                    <option value="plantInterieur">Plante d'intérieur</option>
+                    <option value="aromatique">Aromatique</option>
+                    <option value="arbreFruitier">Arbre fruitier </option>
+                    <option value="succulente">Succulente</option>
+                    <option value="autre">Autre</option>
+                </select>
+                <select class="border rounded-xl w-[30%] h-11 p-2 bg-white">
+                    <option value="" selected disabled> Choix une catégorie </option>
+                    <option value="croissant">A-Z</option>
+                    <option value="decroissant">Z-A</option>
+                    <option value="decroissant">prix croissant </option>
+                    <option value="prix">prix décroissant </option>
+                    <option value="quantite">quantité en stock croissant </option>
+                    <option value="croissant">quantité en stock décroissant</option>
+                </select>
+
+            </div>
+
+            <div class="flex justify-end">
+                <button type="button " class="border rounded-xl w-[30%] h-10 bg-[#66BB6A]">+ Ajout un carte</button>
+            </div>
+
+            <div id="cartes" class="grid sm:grid-cols-1 lg:grid-cols-3 w-[100%] gap-[5%] ">
+                <div class="border bg-[#F7F4ED] rounded-xl  w-100 h-130">
+
+
+
+                    <img src="assets/THEME.jpg" alt="Thyme" class=" border rounded-xl h-[61%]">
+                    <div class="p-2">
+                        <p>THYME</p>
+                        <p>nom sientifique </p>
+                        <p>catigorie</p>
+
+                    </div>
+                    <div class="flex display: flex gap-10 m-3 p-1">
+                        <p class="border rounded-xl w-[50%] h-8 p-1 bg-[#89D7B7]">Stock: 50</p>
+                        <p>20 DH</p>
+                    </div>
+                    <div class="flex display: flex gap-3 justify-center m-2">
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-teal-200">modifier</button>
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-red-200">suprimier</button>
+                    </div>
+
+
+
+                </div>
+                <div class="border bg-[#F7F4ED] rounded-xl  w-100 h-130">
+
+
+
+                    <img src="assets/THEME.jpg" alt="Thyme" class=" border rounded-xl h-[61%]">
+                    <div class="p-2">
+                        <p>THYME</p>
+                        <p>nom sientifique </p>
+                        <p>catigorie</p>
+
+                    </div>
+                    <div class="flex display: flex gap-10 m-3 p-1">
+                        <p class="border rounded-xl w-[50%] h-8 p-1 bg-[#89D7B7]">Stock: 50</p>
+                        <p>20 DH</p>
+                    </div>
+                    <div class="flex display: flex gap-3 justify-center m-2">
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-teal-200">modifier</button>
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-red-200">suprimier</button>
+                    </div>
+
+
+
+                </div>
+                <div class="border bg-[#F7F4ED] rounded-xl  w-100 h-130">
+
+
+
+                    <img src="assets/THEME.jpg" alt="Thyme" class=" border rounded-xl h-[61%]">
+                    <div class="p-2">
+                        <p>THYME</p>
+                        <p>nom sientifique </p>
+                        <p>catigorie</p>
+
+                    </div>
+                    <div class="flex display: flex gap-10 m-3 p-1">
+                        <p class="border rounded-xl w-[50%] h-8 p-1 bg-[#89D7B7]">Stock: 50</p>
+                        <p>20 DH</p>
+                    </div>
+                    <div class="flex display: flex gap-3 justify-center m-2">
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-teal-200">modifier</button>
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-red-200">suprimier</button>
+                    </div>
+
+
+
+                </div>
+                <div class="border bg-[#F7F4ED] rounded-xl  w-100 h-130">
+
+
+
+                    <img src="assets/THEME.jpg" alt="Thyme" class=" border rounded-xl h-[61%]">
+                    <div class="p-2">
+                        <p>THYME</p>
+                        <p>nom sientifique </p>
+                        <p>catigorie</p>
+
+                    </div>
+                    <div class="flex display: flex gap-10 m-3 p-1">
+                        <p class="border rounded-xl w-[50%] h-8 p-1 bg-[#89D7B7]">Stock: 50</p>
+                        <p>20 DH</p>
+                    </div>
+                    <div class="flex display: flex gap-3 justify-center m-2">
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-teal-200">modifier</button>
+                        <button type="button " class="border rounded-xl w-[50%] h-10 bg-red-200">suprimier</button>
+                    </div>
+
+
+
+                </div>
+
+
+
+            </div>
+            <div id="formAjoute" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center ">
+
+                <form id="formActivite" class="flex flex-col  gap-5 p-5 rounded-xl bg-white w-[40%] h-[55%]">
+                    <h2 class="font-bold text-lg">Nouvelle carte</h2>
+
+                    <input type="text" id="nom" placeholder="nom" required class="border px-3 py-2 rounded">
+                    <input type="text" id="nom-scientifique" placeholder="nom scientifique " required
+                        class="border px-3 py-2 rounded">
+                    <input type="text" id="catigorie" placeholder="catigorie" required class="border px-3 py-2 rounded">
+                    <input id="stock" placeholder="stock" class="border px-3 py-2 rounded">
+                    <input id="prix" placeholder="prix" class="border px-3 py-2 rounded">
+
+
+                    <div class="flex justify-end gap-3">
+                        <button type="button" id="btnAnnuler" class="border px-4 py-2 rounded-full">Annuler</button>
+                        <button type="submit" id="btnAjouter"
+                            class="bg-teal-300 px-4 py-2 rounded-full">Ajouter</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
